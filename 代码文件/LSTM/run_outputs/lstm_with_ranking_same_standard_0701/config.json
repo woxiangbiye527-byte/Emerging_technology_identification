@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "input": "E:\\论文修改\\Tal\\代码文件\\数据\\Data_2016-2021new.csv",
+  "features": [
+    "Escore",
+    "paper PageCount",
+    "paper Publication ",
+    "Cited Reference",
+    "Times Cited",
+    "Usage Count",
+    "Funding Orgs",
+    "WoS Categories",
+    "Research Areas",
+    "patent Publication",
+    "CR",
+    "CP",
+    "DC",
+    "MC",
+    "IP",
+    "NC",
+    "AU",
+    "AE",
+    "PN"
+  ],
+  "split_fraction": 0.849,
+  "past": 3,
+  "future": 2,
+  "batch_size": 14,
+  "epochs": 4,
+  "learning_rate": 0.001,
+  "device": "cuda:0"
+}
